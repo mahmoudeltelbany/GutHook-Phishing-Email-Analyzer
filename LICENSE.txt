@@ -1,0 +1,72 @@
+HEXRHINO SOFTWARE LICENSE
+Version 1.0, 24 December 2026
+
+Copyright (c) 2026 Mahmoud Eltelbany (HexRhino). All rights reserved.
+
+By installing or using the Software, you accept this license.
+
+1. WHAT THIS COVERS
+
+This license covers ReapEye and GutHook, including their code, detection
+rules, design, names and logos ("the Software"). The Software belongs to
+Mahmoud Eltelbany, who publishes it under the name HexRhino ("the Owner"). You
+receive permission to use it. It is not sold to you.
+
+2. WHAT YOU MAY DO
+
+You may install and use the Software free of charge while it is in beta, for
+yourself or inside your own organization, and keep copies for backup. The
+reports and results you make with it are yours to use and share.
+
+3. WHAT YOU MAY NOT DO
+
+Unless the Owner agrees in writing first, you may not:
+
+- change the Software, or make other software from it;
+- share, publish or upload copies of it. Send people to the HexRhino website
+  instead;
+- sell, rent or lend it, or offer it to others as a service;
+- decompile, disassemble or reverse engineer it;
+- remove or change its copyright notices, names or logos, or present it as
+  your own.
+
+4. EXCEPTIONS
+
+Section 3 does not limit anything that the law allows you to do even without
+permission.
+
+You may test your own copy for security problems in good faith, if you report
+what you find to the Owner and give reasonable time to fix it before you
+publish it.
+
+5. PARTS MADE BY OTHERS
+
+The Software includes components made by others, such as Qt and PySide6 under
+the GNU LGPL version 3. Each keeps its own license, listed with the Software,
+and those licenses decide what you may do with that component. Nothing here
+limits the rights they give you, including the right to replace or modify LGPL
+components, and to reverse engineer the Software for debugging such changes.
+
+6. USE IT LAWFULLY
+
+Scan only systems that you own or have written permission to test. Analyze
+only emails that you are allowed to access. You are responsible for how you
+use the Software.
+
+7. NO WARRANTY
+
+The Software is a beta and is provided as it is, without any warranty. It can
+miss threats and report problems that are not real. As far as the law allows,
+the Owner is not responsible for damage or loss that comes from using it.
+
+8. WHEN IT ENDS
+
+Your permission ends if you break this license. You must then stop using the
+Software and delete your copies. Later versions may come with different terms.
+
+9. EVERYTHING ELSE
+
+All rights that this license does not give you stay with the Owner. This
+license follows the laws of Egypt, without taking away consumer rights you
+have where you live. For permission or questions, use the contact details on
+the HexRhino website.

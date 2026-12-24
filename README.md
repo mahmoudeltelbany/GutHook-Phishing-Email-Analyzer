@@ -1,14 +1,14 @@
-# Phishing Analyzer Engine
+# GutHook: Phishing Email Analyzer
 
-This project is now **GutHook**, a phishing email analyzer for Windows, Kali Linux and Ubuntu. The beta is ready to download.
+**GutHook by HexRhino** examines suspicious emails, scores the risk and maps the attack to MITRE ATT&CK. It runs on Windows 10 and 11, Kali Linux, and Ubuntu 22.04 or newer.
 
 **[Download GutHook and read the install steps](https://mahmoudeltelbany.github.io/hexrhino/#/product/guthook)**
+
+![GutHook after analyzing a practice phishing email](screenshot.png)
 
 ## Project Status
 
 **Status: Beta released, version 2.0.0rc2 (December 2026)**
-
-This repository holds the description of the project. The source code of GutHook is not published here.
 
 ## What GutHook Does
 
@@ -29,6 +29,6 @@ GutHook is a beta and can miss phishing emails: in our tests it missed between t
 
 Python, PySide6 (desktop application), SQLAlchemy and ReportLab.
 
-## License
+## License and source code
 
-GutHook has its own [software license](https://mahmoudeltelbany.github.io/hexrhino/#/license). The LICENSE file in this repository covers only the content of this repository, not GutHook.
+Copyright © 2026 Mahmoud Eltelbany (HexRhino). All rights reserved. This repository presents the product, and its source code is not published. You may use the beta free of charge, but you may not change, share or sell it. See the [software license](LICENSE.txt).
