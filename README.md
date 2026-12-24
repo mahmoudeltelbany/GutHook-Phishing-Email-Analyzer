@@ -1,47 +1,34 @@
 # Phishing Analyzer Engine
 
-A planned modular Python-based cybersecurity tool designed to analyze suspicious emails and identify potential phishing indicators.
+This project is now **GutHook**, a phishing email analyzer for Windows, Kali Linux and Ubuntu. The beta is ready to download.
 
-The project aims to provide a structured analysis of email content, URLs, headers, and attachments to help identify suspicious activities and assess phishing risks.
+**[Download GutHook and read the install steps](https://mahmoudeltelbany.github.io/hexrhino/#/product/guthook)**
 
 ## Project Status
 
-**Status: Planned — Under Development**
+**Status: Beta released, version 2.0.0rc2 (December 2026)**
 
-The project is currently in the planning phase. Implementation has not started yet.
+This repository holds the description of the project. The source code of GutHook is not published here.
 
-## Planned Features
+## What GutHook Does
 
-- **Email Content Analysis** — Identify suspicious language, social engineering techniques, and phishing indicators.
-- **URL Analysis** — Extract and inspect URLs for suspicious patterns.
-- **Email Header Analysis** — Examine sender information and authentication results such as SPF, DKIM, and DMARC.
-- **Attachment Analysis** — Inspect attachment metadata and identify potentially suspicious file characteristics without executing files.
-- **Risk Assessment** — Generate a risk score based on detected indicators.
-- **Security Reports** — Generate structured analysis reports in JSON and PDF formats.
+- **Email content analysis**: finds phishing language and social engineering, in English and Arabic.
+- **URL analysis**: extracts links from the text, HTML, attachments and QR codes, and checks them for suspicious patterns without opening them.
+- **Header analysis**: checks the sender identity and the SPF, DKIM and DMARC results.
+- **Attachment analysis**: checks hashes, file types, archives and macros without running any file.
+- **Risk score**: gives a score from 0 to 100, with the reason for every point.
+- **MITRE ATT&CK and IOCs**: maps findings to attack techniques, and lists indicators of compromise.
+- **Threat intelligence**: optional lookups in VirusTotal, AbuseIPDB, URLhaus and AlienVault OTX, with your own key.
+- **Reports**: terminal, HTML, PDF and JSON.
 
-## Planned Architecture
+## Limits
 
-The project is intended to follow a modular Python architecture, with separate components for email parsing, URL analysis, header inspection, risk scoring, and report generation.
+GutHook is a beta and can miss phishing emails: in our tests it missed between three and six of every ten. A low score does not mean that an email is safe. Use it to help you decide, not to decide for you.
 
-## Technology Stack
+## Technology
 
-- Python
-- Email Parsing
-- Regular Expressions
-- Static Analysis
-- JSON / PDF Reporting
+Python, PySide6 (desktop application), SQLAlchemy and ReportLab.
 
-## Design Goals
+## License
 
-- Modular and reusable architecture.
-- Safe analysis without executing suspicious attachments.
-- Clear findings and risk explanations.
-- Designed for future integration into the CyberCore cybersecurity framework.
-
-## Future Integration
-
-The Phishing Analyzer Engine is planned as an independent component of **CyberCore**, alongside other security engines.
-
-## Disclaimer
-
-This project is intended for educational and defensive cybersecurity purposes. It is currently a planned project and does not yet provide implemented analysis functionality.
+GutHook has its own [software license](https://mahmoudeltelbany.github.io/hexrhino/#/license). The LICENSE file in this repository covers only the content of this repository, not GutHook.
