@@ -21,9 +21,17 @@
 - **Threat intelligence**: optional lookups in VirusTotal, AbuseIPDB, URLhaus and AlienVault OTX, with your own key.
 - **Reports**: terminal, HTML, PDF and JSON.
 
+## See for Yourself
+
+- **Sample report** of a made-up phishing email: [PDF](examples/phishing_credential_report.pdf), [HTML](examples/phishing_credential_report.html) or [JSON](examples/phishing_credential_report.json)
+- **[Detection accuracy](docs/accuracy.md)**: how it was measured, and what is missed
+- **[Architecture](docs/architecture.md)**: how it is built, and why
+
+![The dashboard of GutHook](docs/dashboard.png)
+
 ## Limits
 
-GutHook is a beta and can miss phishing emails: in our tests it missed between three and six of every ten. A low score does not mean that an email is safe. Use it to help you decide, not to decide for you.
+GutHook is a beta and can miss phishing emails: in our tests it missed between three and six of every ten. It raised a false alarm on about 1 in 100 legitimate emails, most of them old. See [how this was measured](docs/accuracy.md). A low score does not mean that an email is safe. Use it to help you decide, not to decide for you.
 
 ## Technology
 
